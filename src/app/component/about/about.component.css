@@ -1,0 +1,114 @@
+.tittle-text {
+  h1 {
+    width: 60%;
+    margin-top: 20px;
+    margin-bottom: 80px;
+    font-family: "Tenor Sans", sans-serif;
+    color: #000;
+    font-size: 54px;
+    line-height: 60px;
+    font-weight: 400;
+    text-transform: uppercase;
+  }
+}
+
+.header-image {
+  .header {
+    background-image: url(../../../assets/Images/bg-header.jpg);
+    height: 80vh;
+    background-size: cover;
+    background-position: center;
+  }
+}
+.about-blog {
+  h6 {
+    margin-top: 70px !important;
+    margin-bottom: 30px;
+    font-family: "Tenor Sans", sans-serif;
+    color: #000;
+    font-size: 20px;
+    line-height: 24px;
+    text-transform: uppercase;
+  }
+  p {
+    width: 70%;
+    margin-top: 20px;
+    margin-bottom: 50px;
+    font-family: "Source Serif Pro", sans-serif;
+    color: #000;
+    font-size: 18px;
+    line-height: 30px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .tittle-text {
+    h1 {
+      width: 100%;
+      font-size: 36px;
+      line-height: 42px;
+    }
+  }
+  .about-blog {
+    p {
+      width: 100%;
+    }
+  }
+}
+
+.our-team {
+  h6 {
+    margin-bottom: 30px;
+    font-family: "Tenor Sans", sans-serif;
+    color: #000;
+    font-size: 20px;
+    line-height: 24px;
+    text-transform: uppercase;
+  }
+  .team-member {
+    h6 {
+      margin-top: 10px;
+      margin-bottom: -5px !important;
+      font-family: "Source Serif Pro", sans-serif;
+      color: #000;
+      font-size: 18px;
+      line-height: 30px;
+      font-weight: 700;
+    }
+  }
+}
+
+.contact {
+  padding: 90px 55px 30px 55px;
+  border: 1px solid #000;
+  text-align: center;
+  display: flex;
+
+  flex-direction: column;
+  align-items: center;
+  min-height: 370px;
+  .number {
+    color: #fff;
+    width: 60px;
+    height: 60px;
+
+    display: flex;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: 700;
+    align-items: center;
+    border-radius: 50%;
+    background-color: #000;
+  }
+  .subtittle {
+    margin: 20px 0;
+  }
+  .info {
+    font-family: "Source Serif Pro", sans-serif;
+    color: #000;
+    font-size: 18px;
+    line-height: 24px;
+    font-weight: 400;
+    letter-spacing: -0.5px;
+  }
+}

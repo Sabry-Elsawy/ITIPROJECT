@@ -1,0 +1,78 @@
+<div class="footer py-5">
+  <div class="container py-5">
+    <div class="top-section d-flex align-items-center photo-gallary pb-5">
+      <h1>Noiceland</h1>
+      <p>© 2018 Noiceland™, all rights reserved</p>
+    </div>
+
+    <div class="Categories py-5">
+      <div class="row g-4 middle-section">
+        <div class="col-lg-8 middle-section1">
+          <div class="catogary-list">
+            <div
+              [ngClass]="{ open: isOpen }"
+              class="tittle py-3 d-flex align-items-center justify-content-between"
+            >
+              <p class="">Categories</p>
+              <i
+                (click)="openCatogary()"
+                class="fa-solid fa-caret-down d-none"
+              ></i>
+            </div>
+            <div [ngClass]="{ openList: isOpen }" class="catogary-linkS">
+              <div class="row">
+                <div class="col-md-3">
+                  <a class="catogary-link">Animation</a>
+                  <a class="catogary-link">Interactive Design</a>
+                </div>
+                <div class="col-md-3">
+                  <a class="catogary-link">Architecture</a>
+                  <a class="catogary-link">Miscellaneous </a>
+                </div>
+                <div class="col-md-3">
+                  <a class="catogary-link">Graphic Design</a>
+                  <a class="catogary-link">Photography </a>
+                </div>
+                <div class="col-md-3">
+                  <a class="catogary-link">Illustration</a>
+                  <a class="catogary-link">Product Design </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 d-flex justify-content-end middle-section2">
+          <div class="contact w-100 px-xl-5">
+            <p class="pb-3">Subscribe to newsletter</p>
+            <form>
+              <input type="email" placeholder="Email address" required />
+              <button type="submit">send</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-links">
+      <div class="row g-4">
+        <div class="col-lg-2 col-sm-6">
+          <p class="pb-3">Information</p>
+          <a>about</a>
+          <a> contact</a>
+          <a>terms</a>
+        </div>
+        <div class="col-lg-2 col-sm-6">
+          <p class="pb-3">follow us</p>
+          <a>instagram</a>
+          <a> facebook</a>
+          <a>twitter</a>
+        </div>
+        <div class="col-lg-2 col-sm-6">
+          <p class="pb-3">Template</p>
+          <a>Image License Info</a>
+          <a> Powered by Webflow</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

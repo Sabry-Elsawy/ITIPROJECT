@@ -1,1 +1,57 @@
+
+*{
+ 
+    box-sizing: border-box !important;
+}
+:root{
+    --primary-color: #000; /* Green */
+    --secondary-color: #666; /* Red */
+    --background-color: #fff; /* Light Gray */
+    --text-color: #999; /* Dark Gray */
+    --font-family: 'Tenor Sans', sans-serif;
+}
+
+
+  
 /* You can add global styles to this file, and also import other style files */
+       span{
+          
+    font-family: 'Libre Franklin', sans-serif;
+    color: #999;
+    font-size: 10px;
+    line-height: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-decoration: none;
+    text-transform: uppercase;
+        }
+        .link{
+                font-family: 'Libre Franklin', sans-serif;
+    color: #000;
+    font-size: 10px;
+    line-height: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-decoration: none;
+    text-transform: uppercase;
+    cursor: pointer;
+    &:hover a{
+       
+        text-decoration: underline;
+    }
+        }
+
+/* ===================================== */
+/* ===============start photo gallary section=========================== */
+.descriptionCard{
+  margin: 10px 0;
+    font-family: 'Tenor Sans', sans-serif;
+    color: #000;
+    font-size: 20px;
+    line-height: 24px;
+    font-weight: 400;
+    text-transform: uppercase;
+}
+.photo-gallary{
+    border-bottom: 1px solid #9999997b;
+}

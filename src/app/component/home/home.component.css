@@ -1,0 +1,49 @@
+.hero{
+    margin: 50px 0;
+    .content{
+
+        h2{
+    margin-top: 15px;
+    margin-bottom: 25px;
+    font-family: 'Tenor Sans', sans-serif;
+    color: #000;
+    font-size: 36px;
+    line-height: 42px;
+    font-weight: 400;
+    text-transform: uppercase;
+        }
+        p{
+    font-family: 'Source Serif Pro', sans-serif;
+    color: #666;
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+        }
+
+    }
+}
+ 
+/* ===============End photo gallary section=========================== */
+ 
+/* ===============start latest news section=========================== */
+
+ .latest {
+    button {
+       
+        font-family: 'Libre Franklin', sans-serif;
+        color: #000;
+        font-size: 12px;
+        padding: 20px 30px;
+        font-weight: 600;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        background-color: transparent;
+        border: 1px solid #000;
+        cursor: pointer;
+        &:hover {
+            background-color: #000;
+            color: #fff;
+        }
+    }
+ }
+/* ===============End latest news section=========================== */
